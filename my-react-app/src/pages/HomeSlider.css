@@ -1,0 +1,260 @@
+.slider-content {
+    color: #fff;
+    padding: 20px;
+}
+
+.slider-content h1 span {
+    color: #f2542d;
+}
+
+.theme-btn {
+    background-color: #f2542d;
+    padding: 10px 20px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.slider-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #0e0e0e;
+    padding: 2rem;
+    font-family: 'Roboto', sans-serif;
+}
+
+.slider-content {
+    max-width: 600px;
+    text-align: left;
+    animation: slideFadeIn 1.2s ease-in-out forwards;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+@keyframes slideFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sub-title {
+    display: inline-block;
+    font-size: 18px;
+    color: #3f3f3f;
+    margin-bottom: 15px;
+}
+
+.slider-content h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #3f3f3f;
+}
+
+.slider-content .italic-text {
+    font-style: italic;
+    color: #3f3f3f;
+}
+
+.theme-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #d2691e;
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.theme-btn:hover {
+    background-color: #a14b0f;
+}
+
+.slick-dots li button {
+ width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border 0.3s ease;
+}
+
+/* Inner dot */
+.slick-dots li button:before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  top: 9px;
+  left: 9px;
+  background-color: #6c6c6c;  /* Inactive dot fill */
+  border-radius: 50%;
+  opacity: 1;
+  transition: background-color 0.3s ease;
+}
+
+/* Active dot styles */
+.slick-dots li.slick-active button {
+  border-color: white; /* White ring */
+  border: 2.1px solid #e2dede;
+}
+
+.slick-dots li.slick-active button:before {
+  background-color: white; 
+
+}
+
+.slick-dots {
+  bottom: -33px;
+}
+.slick-dots li {
+  margin: 0 10px;
+}
+
+/* styles.css */
+
+.slider-content h1 {
+  font-size: 48px; /* adjust based on design */
+  font-family: 'Playfair Display', serif; /* Elegant serif font */
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  animation: slideFadeIn 1.5s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+.slider-content .sub-title {
+  font-size: 18px;
+  color: #f58220;
+  font-family: 'Open Sans', sans-serif;
+  letter-spacing: 1px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideFadeIn 1s ease-out forwards;
+  animation-delay: 0.2s;
+}
+
+.slider-content .theme-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  background-color: #f58220;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideFadeIn 1s ease-out forwards;
+  animation-delay: 1s;
+}
+
+.theme-btn:hover {
+  background-color: #d46e12;
+}
+
+/* Keyframes */
+@keyframes slideFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.slider-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.slider-content .italic-text {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.custom-image-container {
+  width: 1000px !important;   /* Adjust as needed */
+  height: 500px;  /* Adjust as needed */
+  margin: 0 auto; /* Center the container */
+}
+
+.svg-wrapper {
+  position: absolute;
+  top: 100px;
+  right: 20px;
+  z-index: 10;
+}
+
+@media (max-width: 1024px) {
+  .rotating-image { top: 14%; left: 6%; width: 40px; height: 40px; }
+  .slider-content { max-width: 420px; }
+  .slider-heading { font-size: clamp(26px, 6vw, 44px); }
+  .slider-image { height: min(50vh, 480px); }
+}
+
+/* Tablet and mobile: stack columns vertically */
+@media (max-width: 768px) {
+  .slider-row {
+    flex-direction: column-reverse; /* show slider first, then text (better UX) */
+    align-items: stretch;
+  }
+
+  .slider-left-col {
+    margin: 0;
+    padding-top: 18px;
+    display: block;
+  }
+
+  .slider-content {
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 14px;
+  }
+
+  .slider-heading { font-size: clamp(22px, 8.5vw, 36px); text-align: center; }
+  .sub-title { display: block; text-align: center; margin-bottom: 6px; }
+
+  .rotating-image {
+    top: 6%;
+    left: 84%;
+    width: 36px;
+    height: 36px;
+    opacity: 0.9;
+  }
+
+  .slider-image { min-height: 220px; height: 44vh; }
+  .slider-wrapper { padding-top: 60px; min-height: 55vh; }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .rotating-image { top: 4%; left: 78%; width: 28px; height: 28px; }
+  .slider-wrapper { padding-top: 48px; }
+  .slider-heading { font-size: clamp(20px, 9.5vw, 28px); }
+  .slider-image { height: 38vh; min-height: 180px; }
+  .inline-rotor { width: 28px; height: 28px; }
+  .slider-content { padding: 10px; border-radius: 8px; margin-left: -140px;}
+  .sub-title { font-size: 13px; }
+  
+}
+
+/* accessibility: ensure dots are visible on dark backgrounds */
+.home-slider .slick-dots li button:before { color: #fff; opacity: 0.9; }
+
+/* optional: small tweak for very wide displays */
+@media (min-width: 1400px) {
+  .slider-content { padding: 28px; }
+  .slider-heading { font-size: 64px; }
+}

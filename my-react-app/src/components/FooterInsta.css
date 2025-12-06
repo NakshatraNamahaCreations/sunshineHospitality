@@ -1,0 +1,98 @@
+.instagram-area {
+  background-color: #111;
+  padding: 70px 0;
+}
+
+.instagram-item {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.instagram-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.instagram-item .content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s ease-in-out;
+}
+
+.instagram-item:hover .content {
+  opacity: 1;
+}
+
+.instagram-item .icon svg {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.instagram-item a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.instagram-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.instagram-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Overlay */
+.instagram-item .content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent dark overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.instagram-item:hover .content {
+  opacity: 1;
+}
+
+/* Centered Icon */
+.instagram-item .icon svg {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* Centered Link Text */
+.instagram-item a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .instagram-item {
+    margin-bottom: 20px;
+  }
+}

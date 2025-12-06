@@ -1,0 +1,55 @@
+/* src/App.css */
+body {
+   font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.homepage {
+  text-align: center;
+  padding: 2rem;
+}
+
+.header {
+  background: #172242;
+  color: white;
+  padding: 3rem 1rem;
+}
+
+.features, .about {
+  margin: 3rem auto;
+  max-width: 800px;
+  text-align: left;
+}
+
+.features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.features li {
+  margin: 0.5rem 0;
+}
+
+.footer {
+  background: #eee;
+  padding: 1rem;
+  margin-top: 4rem;
+}
+
+  .navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .navbar-nav .nav-link:hover {
+    color: #f8f9fa !important; /* lighter white on hover */
+  }
+  .nav-link:hover {
+  text-decoration: underline;
+    /* text-decoration-thickness: 2px; */
+  text-underline-offset: 4px;
+}

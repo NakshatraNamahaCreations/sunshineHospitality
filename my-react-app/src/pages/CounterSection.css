@@ -1,0 +1,28 @@
+.counter-area {
+  /* background-color:  #f4f1ec; */
+  padding: 60px 0;
+  font-family: 'Cormorant Garamond', serif;
+}
+.counter-area12{
+     background-color:  #f4f1ec;
+     padding: 50px 50px;
+}
+
+.counter-area .col-md-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.counter-area h2 {
+  color: #000 !important; /* Warm gold/yellow (text-warning override) */
+  font-size: 52px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.counter-area p {
+  color: #333;
+  font-size: 20px;
+  margin: 0;
+}

@@ -1,0 +1,132 @@
+.about-section {
+  position: relative;
+  height: 80vh;
+  background-image: url('../assets/images/about.jpg'); /* or use full path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.about-section .overlay {
+  background-color: rgba(0, 0, 0, 0.5); /* dark transparent overlay */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.cormorant-font{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem !important;
+}
+.breadcrumb-item a,
+.breadcrumb-item.active {
+  font-size: 1.125rem; /* Equivalent to 18px */
+}
+
+.custom-icon-img {
+  width: 80px;
+  height: auto;
+  object-fit: contain;
+}
+.team-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  background-color: #fff;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.team-img {
+  height: 300px;           /* set fixed height */
+  width: 100%;             /* full width */
+  object-fit: cover;       /* ensures image fills and crops properly */
+  display: block;
+}
+
+.social-icons {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons a {
+  width: 32px;
+  height: 32px;
+  background-color: #9b5728;
+  color: white;
+  text-align: center;
+  line-height: 32px;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.team-img-wrapper:hover .social-icons {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+.why-choose-us-section {
+  background-color: #fff;
+}
+
+.room-item h5 {
+  font-family: "Georgia", serif;
+}
+
+.circle-button {
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.experience-overlay {
+  position: absolute;
+  bottom: 30px;
+  left: -40px;
+  width: 320px;
+  background-color: #b65c1b; /* Dark orange */
+  color: white;
+  z-index: 2;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.bg-orange {
+  background-color: #b65c1b !important;
+}
+
+.progress {
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.progress-bar {
+  background-color: white;
+}
+
+.img-fluid{
+   width: 600px;
+  height: 200px;
+  padding-left: 50px;
+  object-fit: cover;
+}
